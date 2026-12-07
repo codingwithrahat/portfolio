@@ -4,490 +4,554 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rahat</title>
+  <title>Mohammad Rahat Hossan</title>
   <meta name="description"
-    content="Modern portfolio for a competitive programmer with skills, achievements, education and contact sections." />
+    content="Mohammad Rahat Hossan — CSE Undergraduate, Backend & AI Developer, and Competitive Programmer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-  <div class="background-glow glow-1"></div>
-  <div class="background-glow glow-2"></div>
+  <!-- Floating Pill Navbar -->
+  <header class="navbar-wrap">
+    <div class="navbar">
+      <a href="#home" class="signature-logo">Rahat Hossan</a>
 
-  <header class="navbar">
-    <a href="#home" class="logo-signature">Mohammad Rahat Hossan</a>
-    <nav class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#skills">Skills</a>
-      <a href="#achievements">Achievements</a>
-      <a href="#cp">CP</a>
-      <a href="#projects">Projects</a>
-      <a href="#publications">Publications</a>
-      <a href="#activities">Activities</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="menu-btn" aria-label="Toggle navigation">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#education">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+          </svg>
+          Education
+        </a>
+        <a href="#achievements">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+            <path d="M4 22h16" />
+            <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+            <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+            <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+          </svg>
+          Achievements
+        </a>
+        <a href="#skills">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="m14.7 6.3 1.6 1.6-7.6 7.6-1.6-1.6z" />
+            <path d="M19.5 4.5a2.12 2.12 0 0 1 0 3L8.5 18.5 4 20l1.5-4.5L16.5 4.5a2.12 2.12 0 0 1 3 0z" />
+          </svg>
+          Skills
+        </a>
+        <a href="#cp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6" />
+            <polyline points="8 6 2 12 8 18" />
+          </svg>
+          Problem Solving
+        </a>
+        <a href="#projects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+          </svg>
+          Projects
+        </a>
+        <a href="#publications">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+          </svg>
+          Publications
+        </a>
+        <a href="#contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          Contact
+        </a>
+      </nav>
+
+      <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </header>
 
-  <main>
-    <section id="home" class="hero section">
-      <div class="hero-content reveal">
-        <p class="eyebrow">CSE Undergraduate • Competitive Programmer</p>
-        <h1>Hi, I'm <span>Rahat </span></h1>
-        <p class="hero-text">
-          Passionate about software engineering, competitive programming, and building impactful solutions. I develop
-          scalable applications, solve complex algorithmic problems, and enjoy turning ideas into real-world projects.
-          ICPC Asia DhakaRegionalist with a strong foundation in Data Structures and Algorithms.
+  <main class="container">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Hi, I'm Mohammad Rahat Hossan</h1>
+        <p class="hero-bio">
+          CSE Undergraduate at <strong>Southeast University</strong> focused on
+          <strong>Backend Development</strong> and <strong>AI Engineering</strong> |
+          Building scalable REST APIs with <strong>Spring Boot</strong> &amp; <strong>FastAPI</strong>
+          and RAG pipelines with <strong>LangChain</strong>
         </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Let’s Connect</a>
-          <a href="resume/mohammad_rahat_hossan_cv.pdf" class="btn btn-secondary" target="_blank"
-            rel="noopener noreferrer">Resume</a>
-        </div>
 
-        <div class="platform-links">
-          <a class="platform-card" href="https://www.linkedin.com/in/mohammadrahathossan" target="_blank"
-            rel="noopener noreferrer" aria-label="LinkedIn">
-            <img src="images/linkedinLogo.webp" alt="LinkedIn" />
+        <div class="hero-divider"></div>
+
+        <p class="hero-highlights">
+          <strong>2× ICPC Asia Dhaka Regionalist</strong> | <strong>2× Intra-University Champion</strong> |
+          <strong>1200+</strong> Problems Solved
+        </p>
+
+        <div class="hero-socials">
+          <a href="https://github.com/codingwithrahat" class="icon-btn" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
           </a>
-          <a class="platform-card" href="https://github.com/codingwithrahat" target="_blank" rel="noopener noreferrer"
-            aria-label="GitHub">
-            <img src="images/githubLOGO.png" alt="GitHub" />
+          <a href="https://www.linkedin.com/in/mohammadrahathossan" class="icon-btn" target="_blank"
+            rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+            </svg>
           </a>
-          <a class="platform-card" href="mailto:codingwithrahat@gmail.com" aria-label="Gmail">
-            <img src="images/gmailLogo.jpg" alt="Gmail" />
+          <a href="mailto:rahathossan2002@gmail.com" class="icon-btn" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </a>
+          <a href="resume/Mohammad_Rahat_Hossan_CV.pdf" class="cv-pill" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
+            Resume / CV ↗
           </a>
         </div>
       </div>
 
-      <div class="hero-card reveal">
-        <div class="profile-card">
-          <img src="images/rahat.jpg" alt="Mohammad Rahat" class="profile-photo" />
-        </div>
+      <div class="hero-photo-wrap">
+        <img src="images/rahat.jpg" alt="Mohammad Rahat Hossan" class="hero-photo" />
       </div>
     </section>
 
-    <section id="skills" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Skills</p>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-card reveal">
-          <!-- <div class="skill-emoji">💻</div> -->
-          <h3>Programming Languages</h3>
-          <p>Core coding stack with strong command over modern and low-level languages.</p>
-          <div class="skill-tags">
-            <span class="skill-tag expert">C++</span>
-            <span class="skill-tag expert">Python</span>
-            <span class="skill-tag advanced">C</span>
-            <span class="skill-tag advanced">Java</span>
-            <span class="skill-tag intermediate">SQL</span>
-            <span class="skill-tag intermediate">Assembly</span>
-            <span class="skill-tag intermediate">Bash</span>
+    <!-- Education -->
+    <section id="education" class="section">
+      <h2 class="section-heading">Education</h2>
+      <div class="card-stack">
+        <article class="card edu-card">
+          <div class="edu-logo-box">
+            <img src="images/seu_logo.png" alt="Southeast University" />
+          </div>
+          <div class="edu-info">
+            <div class="card-top">
+              <h3>Southeast University</h3>
+              <span class="badge-date">2023 – Present</span>
+            </div>
+            <p class="card-sub">B.Sc. in Computer Science and Engineering</p>
+            <p class="card-meta">CGPA: 3.92 / 4.00</p>
           </div>
         </article>
 
-        <article class="skill-card reveal">
-          <!-- <div class="skill-emoji">🗄️</div> -->
-          <h3>Database</h3>
-          <p>Structured data handling and query-based application development.</p>
-          <div class="skill-tags">
-            <span class="skill-tag expert">MySQL</span>
-            <span class="skill-tag advanced">PostgreSQL</span>
-            <span class="skill-tag intermediate">SQLite</span>
+        <article class="card edu-card">
+          <div class="edu-logo-box">
+            <img src="images/mcpsc_logo.jpeg" alt="Mirpur Cantonment Public School and College" />
+          </div>
+          <div class="edu-info">
+            <div class="card-top">
+              <h3>Mirpur Cantonment Public School and College</h3>
+              <span class="badge-date">2019 – 2021</span>
+            </div>
+            <p class="card-sub">Higher Secondary Certificate — Science</p>
+            <p class="card-meta">GPA: 5.00</p>
           </div>
         </article>
 
-        <article class="skill-card reveal">
-          <!-- <div class="skill-emoji">🌐</div> -->
-          <h3>Web Technologies</h3>
-          <p>Frontend and API development with clean, responsive interfaces.</p>
-          <div class="skill-tags">
-            <span class="skill-tag expert">FastAPI</span>
-            <span class="skill-tag advanced">HTML</span>
-            <span class="skill-tag advanced">CSS</span>
+        <article class="card edu-card">
+          <div class="edu-logo-box">
+            <img src="images/acps_logo.png" alt="Adamjee Cantonment Public School" />
           </div>
-        </article>
-
-        <article class="skill-card reveal">
-          <!-- <div class="skill-emoji">🛠️</div> -->
-          <h3>Tools &amp; Platforms</h3>
-          <p>Essential development tools and platforms.</p>
-          <div class="skill-tags">
-            <span class="skill-tag advanced">Git</span>
-            <span class="skill-tag advanced">GitHub</span>
-            <span class="skill-tag intermediate">Linux</span>
-          </div>
-        </article>
-
-        <article class="skill-card reveal">
-          <!-- <div class="skill-emoji">🧠</div> -->
-          <h3>Others</h3>
-          <p>Core computer science strengths beyond coding syntax.</p>
-          <div class="skill-tags">
-            <span class="skill-tag expert">Problem Solving</span>
-            <span class="skill-tag advanced">DSA</span>
-            <span class="skill-tag advanced">OOP</span>
-            <span class="skill-tag intermediate">Socket Programming</span>
-            <span class="skill-tag intermediate">Networking</span>
+          <div class="edu-info">
+            <div class="card-top">
+              <h3>Adamjee Cantonment Public School</h3>
+              <span class="badge-date">2014 – 2019</span>
+            </div>
+            <p class="card-sub">Secondary School Certificate — Science</p>
+            <p class="card-meta">GPA: 4.94</p>
           </div>
         </article>
       </div>
     </section>
 
+    <!-- Achievements -->
     <section id="achievements" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Achievements</p>
-      </div>
-      <div class="card-grid">
-        <article class="achievement-card reveal">
-          <h3>ICPC Asia Dhaka Regionalist 2025</h3>
-          <p style="color: var(--neon); font-weight: 600; margin-bottom: 0.4rem;">International Collegiate Programming
-            Contest (ICPC) • Nov 2025</p>
-          <p>Qualified for the ICPC Asia Dhaka Regional Contest by ranking 1st among Southeast University teams in the
-            ICPC Preliminary Contest.</p>
-        </article>
-        <article class="achievement-card reveal">
-          <h3>Honorary Achievement Award 2024</h3>
-          <p style="color: var(--neon); font-weight: 600; margin-bottom: 0.4rem;">Southeast Computer Club (SEUCC) • Dec
-            2024</p>
-          <p>Awarded for outstanding contributions and organizational excellence, recognized as the Best Organizer.</p>
-        </article>
-        <article class="achievement-card reveal">
-          <h3>19th Place | CodeClash - Oscillon 2025</h3>
-          <p style="color: var(--neon); font-weight: 600; margin-bottom: 0.4rem;">IEEE Aust Student Branch • Sep 2025
+      <h2 class="section-heading">Achievements</h2>
+      <div class="card-grid-2">
+        <article class="card">
+          <div class="card-top">
+            <h3>2× ICPC Asia Dhaka Regionalist</h3>
+            <span class="badge-date">2026, 2025</span>
+          </div>
+          <p class="card-text">
+            Qualified for the main round by ranking 1st among Southeast University teams in the preliminary contest
+            (Team: <em>AlgoFlare » SEU</em>).
           </p>
-          <p>Team <strong>AlgoFlare » SEU</strong></p>
         </article>
-        <article class="achievement-card reveal">
-          <h3>51st Place | BUBT IUCPC 2025</h3>
-          <p style="color: var(--neon); font-weight: 600; margin-bottom: 0.4rem;">BUBT Competitive Programming Community
-            • Nov 2025</p>
-          <p>Team <strong>AlgoFlare » SEU</strong></p>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>2× Intra-University Champion</h3>
+            <span class="badge-date">ICPC Preliminary</span>
+          </div>
+          <p class="card-text">
+            Ranked 1st among all participating teams from Southeast University in ICPC Asia Dhaka Preliminary.
+          </p>
         </article>
-        <article class="achievement-card reveal">
-          <h3>Online Judge</h3>
-          <p>Active solver on popular coding platforms with consistent performances:</p>
-          <ul class="achievement-list">
-            <li><strong>Codeforces:</strong> Pupil (1230 max rating)</li>
-            <li><strong>CodeChef:</strong> 2★ (1572 max rating)</li>
-            <li><strong>LeetCode:</strong> 1584 max rating</li>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Top 50 Finalist — AI Builders Hackathon</h3>
+            <span class="badge-date">2026</span>
+          </div>
+          <p class="card-text">
+            MU Inter-University AI Builders Hackathon 2026.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>19th Place — CodeClash Oscillon</h3>
+            <span class="badge-date">Sep 2025</span>
+          </div>
+          <p class="card-text">
+            National contest organized by IEEE AUST Student Branch (Team: <em>AlgoFlare » SEU</em>).
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>51st Place — BUBT IUCPC</h3>
+            <span class="badge-date">Nov 2025</span>
+          </div>
+          <p class="card-text">
+            National Inter-University Collaborative Programming Contest (Team: <em>AlgoFlare » SEU</em>).
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Best Organiser — SEUCC Award</h3>
+            <span class="badge-date">Dec 2024</span>
+          </div>
+          <p class="card-text">
+            Honorary Achievement Award 2024 from Southeast Computer Club for organizational excellence.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Problem Solving & CP -->
+    <section id="cp" class="section">
+      <h2 class="section-heading">Problem Solving</h2>
+      <div class="card cp-summary-card">
+        <div class="cp-stats">
+          <div class="cp-stat">
+            <span class="cp-stat-val">1200+</span>
+            <span class="cp-stat-label">Problems Solved</span>
+          </div>
+          <div class="cp-stat">
+            <span class="cp-stat-val">1277</span>
+            <span class="cp-stat-label">Codeforces (Pupil)</span>
+          </div>
+          <div class="cp-stat">
+            <span class="cp-stat-val">1572</span>
+            <span class="cp-stat-label">CodeChef (2★)</span>
+          </div>
+          <div class="cp-stat">
+            <span class="cp-stat-val">1584</span>
+            <span class="cp-stat-label">LeetCode</span>
+          </div>
+        </div>
+
+        <p class="card-text" style="margin-top: 1rem;">
+          Represented Southeast University at <strong>6 Inter-University Programming Contests (IUPC)</strong>:
+          SUST 2026, NDUB 2026, BUET 2026, CUET 2025, DUET 2025, and AUST 2025.
+        </p>
+
+        <div class="judge-links">
+          <a href="https://codeforces.com/profile/codingwithrahat" target="_blank" rel="noopener noreferrer"
+            class="judge-chip">
+            <img src="images/codeforces.webp" alt="Codeforces" /> Codeforces
+          </a>
+          <a href="https://leetcode.com/u/codingwithrahat/" target="_blank" rel="noopener noreferrer"
+            class="judge-chip">
+            <img src="images/LeetCode_logo.png" alt="LeetCode" /> LeetCode
+          </a>
+          <a href="https://www.codechef.com/users/codewithrahat" target="_blank" rel="noopener noreferrer"
+            class="judge-chip">
+            <img src="images/codechef.png" alt="CodeChef" /> CodeChef
+          </a>
+          <a href="https://icpc.global/ICPCID/OXJU0JKQKSGX" target="_blank" rel="noopener noreferrer"
+            class="judge-chip">
+            <img src="images/icpc-full-logo.6196ada8251755f78bc4.png" alt="ICPC" /> ICPC ID
+          </a>
+          <a href="https://www.hackerrank.com/profile/codingwithrahat" target="_blank" rel="noopener noreferrer"
+            class="judge-chip">
+            <img src="images/HackerRank_logo.png" alt="HackerRank" /> HackerRank
+          </a>
+          <a href="https://vjudge.net/user/codingwithrahat" target="_blank" rel="noopener noreferrer"
+            class="judge-chip">
+            <img src="images/vjudge.jpg" alt="VJudge" /> VJudge
+          </a>
+          <a href="https://judge.beecrowd.com/en/profile/935802" target="_blank" rel="noopener noreferrer"
+            class="judge-chip">
+            <img src="images/beecrowd.png" alt="BeeCrowd" /> BeeCrowd
+          </a>
+          <a href="https://atcoder.jp/users/codingwithrahat" target="_blank" rel="noopener noreferrer"
+            class="judge-chip">
+            <img src="images/atcoder.webp" alt="AtCoder" /> AtCoder
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2 class="section-heading">Projects</h2>
+      <div class="card-stack">
+        <article class="card">
+          <div class="card-top">
+            <h3>Pothik</h3>
+            <span class="tech-tag">Java • Spring Boot • MySQL • MongoDB</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Integrated travel platform unifying journey planning, ticket booking, fare calculation, travel
+              coordination, and anonymous reporting.</li>
+            <li>Engineered RESTful APIs with Spring MVC and Spring Cache; secured with JWT and role-based access control
+              via Spring Security.</li>
+            <li>Hybrid data layer using MySQL (Spring Data JPA) and MongoDB, WebSocket real-time communication,
+              SSLCOMMERZ payments, and tests with JUnit 5 &amp; Spring Boot Test.</li>
           </ul>
         </article>
-        <article class="achievement-card reveal">
-          <h3>Problem Solving</h3>
-          <p>Solved 1000+ problems across various competitive programming platforms.</p>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>JonoSheba AI</h3>
+            <span class="tech-tag">Python • FastAPI • LangChain • Gemini API • ChromaDB</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Bilingual (Bangla/English) AI assistant providing guidance on government services including NID,
+              passport, birth registration, land, tax, and police clearance.</li>
+            <li>Architected a RAG pipeline with LangChain, document loaders/splitters, and ChromaDB vector embeddings
+              integrated with Google Gemini API.</li>
+          </ul>
         </article>
       </div>
 
-    </section>
-
-    <section id="cp" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Competitive Programming</p>
-        <!-- <h2>Competitive Programming</h2> -->
-      </div>
-
-      <div class="achievement-profiles reveal" style="margin-bottom: 1.6rem;">
-        <h3>International Collegiate Programming Contest</h3>
-        <p style="color: var(--muted); margin-bottom: 1.2rem;">Participated in the ICPC, one of the world's most prestigious collegiate programming competitions.</p>
-
-        <div class="participation-grid">
-          <div class="participation-card">
-            <span class="contest-name">ICPC Asia Dhaka Regional 2025</span>
-            <span class="team-tag">Team: <em>AlgoFlare &gt;&gt; SEU</em></span>
-            <span class="rank-badge">Main Round Participated</span>
+      <div class="card-grid-2" style="margin-top: 1rem;">
+        <article class="card">
+          <div class="card-top">
+            <h3>The-Dungeon-Quest</h3>
+            <span class="tech-tag">C++ • OpenGL</span>
           </div>
-          <div class="participation-card">
-            <span class="contest-name">ICPC Asia Dhaka Regional 2025</span>
-            <span class="team-tag">Team: <em>AlgoFlare &gt;&gt; SEU</em></span>
-            <span class="rank-badge">Selected For Main Round</span>
-          </div>
-          <div class="participation-card">
-            <span class="contest-name">ICPC Asia Dhaka Regional 2024</span>
-            <span class="team-tag">Team: <em>SEU_Teerondaz</em></span>
-            <span class="rank-badge">Preliminary Participated</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="achievement-profiles reveal" style="margin-bottom: 1.5rem;">
-        <h3>Inter University Programming Contest</h3>
-        <p style="color: var(--muted); margin-bottom: 1.2rem;">Represented Southeast University in prestigious
-          Inter-University Programming Contests.</p>
-        <div class="participation-grid">
-          <div class="participation-card">
-            <span class="contest-name">SUST IUPC 2026</span>
-            <span class="team-tag">Team: <em>SEU_Turtles</em></span>
-            <span class="rank-badge">Partcipated</span>
-          </div>
-          <div class="participation-card">
-            <span class="contest-name">NDUB IUPC 2026</span>
-            <span class="team-tag">Team: <em>SEU_Turtles</em></span>
-            <span class="rank-badge">Participated</span>
-          </div>
-          <div class="participation-card">
-            <span class="contest-name">BUET IUPC 2026</span>
-            <span class="team-tag">Team: <em>SEU_Turtles</em></span>
-            <span class="rank-badge">Participated</span>
-          </div>
-          <div class="participation-card">
-            <span class="contest-name">CUET IUPC 2025</span>
-            <span class="team-tag">Team: <em>AlgoFlare » SEU</em></span>
-            <span class="rank-badge">Participated</span>
-          </div>
-          <div class="participation-card">
-            <span class="contest-name">DUET IUPC 2025</span>
-            <span class="team-tag">Team: <em>Code4Palestine</em></span>
-            <span class="rank-badge">Participated</span>
-          </div>
-          <div class="participation-card">
-            <span class="contest-name">AUST IUPC 2025</span>
-            <span class="team-tag">Team: <em>Hattimatimtim</em></span>
-            <span class="rank-badge">Participated</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="achievement-profiles reveal">
-        <h3>Programming Platforms</h3>
-         <p style="color: var(--muted); margin-bottom: 1.2rem;">Represented Track my journey across competitive programming platforms, featuring contests, ratings.</p>
-        <div class="profile-links">
-          <a class="profile-link-card" href="https://codeforces.com/profile/codingwithrahat" target="_blank"
-            rel="noopener noreferrer">
-            <img src="images/codeforces.webp" alt="Codeforces" />
-            <span>Codeforces</span>
-          </a>
-          <a class="profile-link-card" href="https://leetcode.com/u/codingwithrahat/" target="_blank"
-            rel="noopener noreferrer">
-            <img src="images/LeetCode_logo.png" alt="LeetCode" />
-            <span>LeetCode</span>
-          </a>
-          <a class="profile-link-card" href="https://www.codechef.com/users/codewithrahat" target="_blank"
-            rel="noopener noreferrer">
-            <img src="images/codechef.png" alt="CodeChef" />
-            <span>CodeChef</span>
-          </a>
-          <a class="profile-link-card" href="https://icpc.global/ICPCID/OXJU0JKQKSGX" target="_blank"
-            rel="noopener noreferrer">
-            <img src="images/icpc-full-logo.6196ada8251755f78bc4.png" alt="ICPC" />
-            <span>ICPCID</span>
-          </a>
-          <a class="profile-link-card" href="https://www.hackerrank.com/profile/codingwithrahat" target="_blank" rel="noopener noreferrer">
-            <img src="images/HackerRank_logo.png" alt="HackerRank" />
-            <span>HackerRank</span>
-          </a>
-           <a class="profile-link-card" href="https://vjudge.net/user/codingwithrahat" target="_blank" rel="noopener noreferrer">
-            <img src="images/vjudge.jpg" alt="VJudge" />
-            <span>VJudge</span>
-          </a>
-          <a class="profile-link-card" href="https://judge.beecrowd.com/en/profile/935802" target="_blank" rel="noopener noreferrer">
-            <img src="images/beecrowd.png" alt="BeeCrowd" />
-            <span>BeeCrowd</span>
-          </a>
-          <a class="profile-link-card" href="https://atcoder.jp/users/codingwithrahat" target="_blank" rel="noopener noreferrer">
-            <img src="images/atcoder.webp" alt="AtCoder" />
-            <span>AtCoder</span>
-          </a>
-          
-         
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Projects</p>
-      </div>
-
-
-      <div class="projects-grid">
-        <article class="project-card reveal">
-          <div class="project-badge">3D Game</div>
-          <h3>The-Dungeon-Quest</h3>
-          <p class="project-desc">A 3D first-person adventure quest game built entirely with OpenGL (GLUT) and C++.</p>
-          <div class="project-tech">
-            <span>C++</span>
-            <span>OpenGL</span>
-            <span>Computer Graphics</span>
-            <span>Game Development</span>
-          </div>
-          <a class="project-link" href="https://github.com/codingwithrahat/The-Dungeon-Quest" target="_blank"
-            rel="noopener noreferrer">GitHub ↗</a>
-          <a class="project-link" href="https://www.youtube.com/watch?v=1k80H9hKDBc" target="_blank"
-            rel="noopener noreferrer">YouTube ↗</a>
-        </article>
-
-
-
-        <article class="project-card reveal">
-          <div class="project-badge">Backend</div>
-          <h3>Todo App API</h3>
-          <p class="project-desc">A RESTful Todo API using FastAPI with SQLite3, implementing CRUD operations and JWT
-            authentication for secure user access.</p>
-          <div class="project-tech">
-            <span>FastAPI</span>
-            <span>SQLite3</span>
-            <span>JWT</span>
-            <span>Python</span>
-          </div>
-          <a class="project-link" href="https://github.com/codingwithrahat/FastAPI-Projects/tree/main/TODO-APP"
-            target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-badge">Networking</div>
-          <h3>Multi-Client Chat System</h3>
-          <p class="project-desc">A real-time multi-client chat system using Java Socket Programming with multithreading
-            for concurrent users.</p>
-          <div class="project-tech">
-            <span>Java</span>
-            <span>Socket Programming</span>
-            <span>Multithreading</span>
-          </div>
-          <a class="project-link"
-            href="https://github.com/codingwithrahat/Java-Socket-Programming/tree/main/Multiclient%20Chat%20System"
-            target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a class="project-link"
-            href="https://www.linkedin.com/posts/mohammadrahathossan_javasocketprogramming-networking-multiclientchat-activity-7421123451190472704-1JZT?utm_source=share&utm_medium=member_desktop&rcm=ACoAADgJSckBKo0LvfmnBZE6adDpdTpAEV61FrI"
-            target="_blank" rel="noopener noreferrer">Linkedin ↗</a>
-
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-badge">Mobile APP</div>
-          <h3>QuickAid - Emergency Buddy</h3>
-          <p class="project-desc">An Android emergency help application using Java, designed to provide essential
-            emergency assistance features and user-friendly interaction.</p>
-          <div class="project-tech">
-            <span>Java</span>
-            <span>Android</span>
-            <span>UI/UX</span>
+          <p class="card-text">3D first-person adventure quest game built entirely with OpenGL (GLUT) and C++.</p>
+          <div class="card-links">
+            <a href="https://github.com/codingwithrahat/The-Dungeon-Quest" target="_blank"
+              rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.youtube.com/watch?v=1k80H9hKDBc" target="_blank"
+              rel="noopener noreferrer">YouTube ↗</a>
           </div>
         </article>
 
-        <article class="project-card reveal">
-          <div class="project-badge">Low-Level</div>
-          <h3>GameVerse</h3>
-          <p class="project-desc">A game using 8086 Assembly language, focusing on low-level programming logic and
-            manual memory/register handling.</p>
-          <div class="project-tech">
-            <span>8086 Assembly</span>
-            <span>Low-Level Logic</span>
+        <article class="card">
+          <div class="card-top">
+            <h3>Todo App API</h3>
+            <span class="tech-tag">FastAPI • SQLite3 • JWT</span>
           </div>
-          <a class="project-link" href="https://github.com/codingwithrahat/Assembly-8086/tree/main/GameVerse"
-            target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a class="project-link"
-            href="https://www.linkedin.com/posts/mohammadrahathossan_build-a-console-game-project-using-8086-assembly-activity-7418715891410022400-iGLK?utm_source=share&utm_medium=member_desktop&rcm=ACoAADgJSckBKo0LvfmnBZE6adDpdTpAEV61FrI"
-            target="_blank" rel="noopener noreferrer">Linkedin ↗</a>
+          <p class="card-text">RESTful Todo API using FastAPI with SQLite3, CRUD operations, and JWT authentication.</p>
+          <div class="card-links">
+            <a href="https://github.com/codingwithrahat/FastAPI-Projects/tree/main/TODO-APP" target="_blank"
+              rel="noopener noreferrer">GitHub ↗</a>
+          </div>
         </article>
 
-        <article class="project-card reveal">
-          <div class="project-badge">Embedded Systems</div>
-          <h3>Human Following Robot</h3>
-          <p class="project-desc">A Human Following Robot using Arduino Uno, designed to autonomously detect and follow
-            a human target using sensor-based control.</p>
-          <div class="project-tech">
-            <span>Arduino Uno</span>
-            <span>Sensors</span>
+        <article class="card">
+          <div class="card-top">
+            <h3>Multi-Client Chat System</h3>
+            <span class="tech-tag">Java • Sockets • Threads</span>
           </div>
-          <a class="project-link"
-            href="https://www.linkedin.com/posts/mohammadrahathossan_robotics-arduino-humanfollowingrobot-activity-7200381023828787201-EC14?utm_source=share&utm_medium=member_desktop&rcm=ACoAADgJSckBKo0LvfmnBZE6adDpdTpAEV61FrI"
-            target="_blank" rel="noopener noreferrer">Linkedin ↗</a>
+          <p class="card-text">Real-time multi-client chat system using Java Socket Programming and multithreading.</p>
+          <div class="card-links">
+            <a href="https://github.com/codingwithrahat/Java-Socket-Programming/tree/main/Multiclient%20Chat%20System"
+              target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/posts/mohammadrahathossan_javasocketprogramming-networking-multiclientchat-activity-7421123451190472704-1JZT"
+              target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>GameVerse</h3>
+            <span class="tech-tag">8086 Assembly</span>
+          </div>
+          <p class="card-text">Console game in 8086 Assembly focusing on low-level logic and manual register handling.</p>
+          <div class="card-links">
+            <a href="https://github.com/codingwithrahat/Assembly-8086/tree/main/GameVerse" target="_blank"
+              rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/posts/mohammadrahathossan_build-a-console-game-project-using-8086-assembly-activity-7418715891410022400-iGLK"
+              target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>QuickAid – Emergency Buddy</h3>
+            <span class="tech-tag">Java • Android</span>
+          </div>
+          <p class="card-text">Android emergency assistance application built with Java for quick emergency help.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Human Following Robot</h3>
+            <span class="tech-tag">Arduino Uno • Sensors</span>
+          </div>
+          <p class="card-text">Autonomous Arduino Uno robot designed to detect and follow a human target using sensors.</p>
+          <div class="card-links">
+            <a href="https://www.linkedin.com/posts/mohammadrahathossan_robotics-arduino-humanfollowingrobot-activity-7200381023828787201-EC14"
+              target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
         </article>
       </div>
     </section>
 
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2 class="section-heading">Skills</h2>
+      <div class="card">
+        <dl class="skills-list">
+          <div class="skill-row">
+            <dt>Languages</dt>
+            <dd>C, C++, Python, Java, JavaScript, SQL, Bash, 8086 Assembly</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Backend</dt>
+            <dd>FastAPI, Spring Boot, Spring Security, Spring MVC, Spring Data JPA, JWT, REST APIs</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Databases</dt>
+            <dd>MySQL, MongoDB, PostgreSQL, SQLite</dd>
+          </div>
+          <div class="skill-row">
+            <dt>AI / GenAI</dt>
+            <dd>LangChain, RAG Pipelines, LLM Integration, Prompt Engineering, Vector Databases (ChromaDB)</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Testing</dt>
+            <dd>JUnit 5, Spring Boot Test, pytest</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Tools</dt>
+            <dd>Git, GitHub, Linux, Docker, Render</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Frontend &amp; Core</dt>
+            <dd>HTML, CSS, Data Structures &amp; Algorithms, OOP, Socket Programming, Networking</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Publications & Activities -->
     <section id="publications" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Publications</p>
-      </div>
-      <div class="publication-card reveal">
-        <h3>A Multilingual Dataset for Religious Hate Speech Detection in Bangla, Banglish, and English</h3>
-        <p>The dataset covers Bangla, Banglish (Romanized Bangla), and English for religious hate speech detection,
-          comprising 5,749 Bangla, 3,783 Banglish, and 1,386 English comments. It supports downstream tasks such as hate
-          speech detection, toxicity analysis, and code-mixed language research, particularly for Bangla-speaking online
-          communities.</p>
-        <span>Mendeley Data • Mar 2, 2026</span>
-        <a href="https://data.mendeley.com/datasets/bcybgsc4fy/1" target="_blank" rel="noopener noreferrer">Show
-          Publication ↗</a>
-      </div>
-    </section>
-
-    <section id="activities" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Activities</p>
-      </div>
-      <div class="card-grid">
-        <article class="achievement-card reveal">
-          <h3>Southeast Computer Club (SEUCC)</h3>
-          <p style="color: var(--neon); font-weight: 600; margin-bottom: 0.4rem;">Sub-Executive</p>
-          <p style="font-size: 0.9rem; margin-bottom: 0.8rem; color: var(--muted);">Feb 2024 – Dec 2024</p>
-          <p>Actively engaged in cultivating a competitive programming environment, supporting workshops, and organizing
-            events within Southeast University.</p>
+      <h2 class="section-heading">Publications &amp; Activities</h2>
+      <div class="card-stack">
+        <article class="card">
+          <div class="card-top">
+            <h3>A Multilingual Dataset for Religious Hate Speech Detection in Bangla, Banglish, and English</h3>
+            <span class="badge-date">Mendeley Data • Mar 2026</span>
+          </div>
+          <p class="card-text">
+            Dataset comprising 5,749 Bangla, 3,783 Banglish (Romanized Bangla), and 1,386 English comments supporting
+            hate speech detection, toxicity analysis, and code-mixed language research.
+          </p>
+          <div class="card-links">
+            <a href="https://data.mendeley.com/datasets/bcybgsc4fy/1" target="_blank" rel="noopener noreferrer">Show
+              Publication ↗</a>
+          </div>
         </article>
-        <article class="achievement-card reveal">
-          <h3>MCPSC Drum Club</h3>
-          <p style="color: var(--neon); font-weight: 600; margin-bottom: 0.4rem;">IT Secretary</p>
-          <p style="font-size: 0.9rem; margin-bottom: 0.8rem; color: var(--muted);">Jan 2020 – Jan 2021</p>
-          <p>Managed technical logistics, online presence, and digital promotions for club activities and events.</p>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Southeast Computer Club (SEUCC)</h3>
+            <span class="badge-date">Jan 2024 – Dec 2024</span>
+          </div>
+          <p class="card-sub">Sub-Executive &amp; Robotics Team In-Charge</p>
+          <p class="card-text">
+            Organized <em>“Introduction to Robotics – The Ultimate Roadmap”</em>, supported competitive programming
+            workshops, and received the <strong>Best Organiser</strong> award (SEUCC Honorary Achievement Award 2024).
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>MCPSC Drum Club</h3>
+            <span class="badge-date">Jan 2020 – Jan 2021</span>
+          </div>
+          <p class="card-sub">IT Secretary</p>
+          <p class="card-text">
+            Managed technical logistics, online presence, and digital promotions for club activities and events.
+          </p>
         </article>
       </div>
     </section>
 
-    <section id="education" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Education</p>
-      </div>
-      <div class="timeline reveal">
-        <div class="timeline-item">
-          <h3>B.Sc. in Computer Science and Engineering</h3>
-          <p>Southeast University • Jul 2023 – Present</p>
-          <span>CGPA: 3.91</span>
-        </div>
-        <div class="timeline-item">
-          <h3>Higher Secondary Certificate - Science</h3>
-          <p>Mirpur Cantonment Public School and College • 2019 – 2021</p>
-          <span>GPA: 5.00</span>
-        </div>
-        <div class="timeline-item">
-          <h3>Secondary School Certificate - Science</h3>
-          <p>Adamjee Cantonment Public School • 2014 – 2019</p>
-          <span>GPA: 4.94</span>
-        </div>
-      </div>
-    </section>
-
+    <!-- Contact (No email form) -->
     <section id="contact" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Contact</p>
-        <h2>Let’s Work Together</h2>
-      </div>
-      <div class="contact-wrap reveal">
-        <div class="contact-info">
-          <p>📧 Email: codingwithrahat@gmail.com</p>
-          <p>📞 Phone: +880 1571556201</p>
-          <p>📍 Location: Dhaka, Bangladesh</p>
+      <h2 class="section-heading">Contact</h2>
+      <div class="card contact-card">
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:rahathossan2002@gmail.com">rahathossan2002@gmail.com</a>
         </div>
-        <form class="contact-form" action="https://formsubmit.co/codingwithrahat@gmail.com" method="POST">
-          <input type="text" name="name" placeholder="Your Name" required />
-          <input type="email" name="email" placeholder="Your Email" required />
-          <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
-          <input type="hidden" name="_subject" value="New Portfolio Message" />
-          <input type="hidden" name="_captcha" value="false" />
-          <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
+        <div class="contact-item">
+          <span class="contact-label">Phone</span>
+          <a href="tel:+8801571556201">+880 1571-556201</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Location</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Profiles</span>
+          <div class="card-links" style="margin-top: 0;">
+            <a href="https://github.com/codingwithrahat" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/mohammadrahathossan" target="_blank"
+              rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>© <span id="year"></span> Mohammad Rahat Hossan. All rights reserved.</p>
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Mohammad Rahat Hossan</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
