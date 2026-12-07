@@ -121,6 +121,21 @@ a:hover {
   height: 2px;
   background: var(--text);
   border-radius: 2px;
+  transform-origin: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-btn[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.menu-btn[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.menu-btn[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
 }
 
 /* Hero */
@@ -396,23 +411,25 @@ a:hover {
 }
 
 .judge-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  margin-top: 1.1rem;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 1.15rem;
 }
 
 .judge-chip {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.38rem 0.75rem;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.62rem 0.75rem;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 8px;
   color: var(--text-secondary);
-  font-size: 0.84rem;
+  font-size: 0.9rem;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .judge-chip:hover {
@@ -423,13 +440,32 @@ a:hover {
 }
 
 .judge-chip img {
-  width: 16px;
-  height: 16px;
+  width: 19px;
+  height: 19px;
   object-fit: contain;
   border-radius: 2px;
 }
 
 /* Projects */
+.featured-project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.featured-project-card .card-links {
+  margin-top: auto;
+  padding-top: 0.9rem;
+}
+
+.project-poster {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border-soft);
+  margin-bottom: 1rem;
+}
+
 .tech-tag {
   font-family: var(--font-mono);
   font-size: 0.78rem;
@@ -522,12 +558,12 @@ a:hover {
   .menu-btn {
     display: flex;
     padding: 3px;
-    gap: 3.5px;
+    gap: 4px;
   }
 
   .menu-btn span {
     width: 17px;
-    height: 1.8px;
+    height: 2px;
   }
 
   .nav-links {
@@ -571,12 +607,20 @@ a:hover {
   .hero-content h1 {
     font-size: 2.1rem;
   }
+
+  .judge-links {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 640px) {
   .card-grid-2,
   .cp-stats {
     grid-template-columns: 1fr;
+  }
+
+  .judge-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .skill-row,
