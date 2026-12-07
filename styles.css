@@ -284,6 +284,7 @@ a:hover {
 }
 
 .card {
+  min-width: 0;
   background: #ffffff;
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -470,6 +471,7 @@ a:hover {
   font-family: var(--font-mono);
   font-size: 0.78rem;
   color: var(--muted);
+  overflow-wrap: break-word;
 }
 
 .bullet-list {
@@ -608,15 +610,33 @@ a:hover {
     font-size: 2.1rem;
   }
 
+  .card-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
   .judge-links {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
-  .card-grid-2,
   .cp-stats {
     grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 1rem 1.05rem;
+  }
+
+  .featured-project-card .card-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .bullet-list {
+    font-size: 0.89rem;
+    padding-left: 1rem;
   }
 
   .judge-links {
