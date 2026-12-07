@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -19,17 +19,7 @@
   <!-- Floating Pill Navbar -->
   <header class="navbar-wrap">
     <div class="navbar">
-      <a href="#home" class="signature-logo">Rahat Hossan</a>
-
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#education">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-            stroke-linejoin="round">
-            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-            <path d="M6 12v5c3 3 9 3 12 0v-5" />
-          </svg>
-          Education
-        </a>
         <a href="#achievements">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
             stroke-linejoin="round">
@@ -42,6 +32,13 @@
           </svg>
           Achievements
         </a>
+        <a href="#projects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+          </svg>
+          Projects
+        </a>
         <a href="#skills">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
             stroke-linejoin="round">
@@ -50,27 +47,30 @@
           </svg>
           Skills
         </a>
-        <a href="#cp">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-            stroke-linejoin="round">
-            <polyline points="16 18 22 12 16 6" />
-            <polyline points="8 6 2 12 8 18" />
-          </svg>
-          Problem Solving
-        </a>
-        <a href="#projects">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-            stroke-linejoin="round">
-            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
-          </svg>
-          Projects
-        </a>
         <a href="#publications">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
             stroke-linejoin="round">
             <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
           </svg>
           Publications
+        </a>
+        <a href="#education">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+          </svg>
+          Education
+        </a>
+        <a href="#activities">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+          Activities
         </a>
         <a href="#contact">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
@@ -146,54 +146,6 @@
 
       <div class="hero-photo-wrap">
         <img src="images/rahat.jpg" alt="Mohammad Rahat Hossan" class="hero-photo" />
-      </div>
-    </section>
-
-    <!-- Education -->
-    <section id="education" class="section">
-      <h2 class="section-heading">Education</h2>
-      <div class="card-stack">
-        <article class="card edu-card">
-          <div class="edu-logo-box">
-            <img src="images/seu_logo.png" alt="Southeast University" />
-          </div>
-          <div class="edu-info">
-            <div class="card-top">
-              <h3>Southeast University</h3>
-              <span class="badge-date">2023 – Present</span>
-            </div>
-            <p class="card-sub">B.Sc. in Computer Science and Engineering</p>
-            <p class="card-meta">CGPA: 3.92 / 4.00</p>
-          </div>
-        </article>
-
-        <article class="card edu-card">
-          <div class="edu-logo-box">
-            <img src="images/mcpsc_logo.jpeg" alt="Mirpur Cantonment Public School and College" />
-          </div>
-          <div class="edu-info">
-            <div class="card-top">
-              <h3>Mirpur Cantonment Public School and College</h3>
-              <span class="badge-date">2019 – 2021</span>
-            </div>
-            <p class="card-sub">Higher Secondary Certificate — Science</p>
-            <p class="card-meta">GPA: 5.00</p>
-          </div>
-        </article>
-
-        <article class="card edu-card">
-          <div class="edu-logo-box">
-            <img src="images/acps_logo.png" alt="Adamjee Cantonment Public School" />
-          </div>
-          <div class="edu-info">
-            <div class="card-top">
-              <h3>Adamjee Cantonment Public School</h3>
-              <span class="badge-date">2014 – 2019</span>
-            </div>
-            <p class="card-sub">Secondary School Certificate — Science</p>
-            <p class="card-meta">GPA: 4.94</p>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -439,9 +391,9 @@
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- Technical Skills -->
     <section id="skills" class="section">
-      <h2 class="section-heading">Skills</h2>
+      <h2 class="section-heading">Technical Skills</h2>
       <div class="card">
         <dl class="skills-list">
           <div class="skill-row">
@@ -476,9 +428,9 @@
       </div>
     </section>
 
-    <!-- Publications & Activities -->
+    <!-- Publications -->
     <section id="publications" class="section">
-      <h2 class="section-heading">Publications &amp; Activities</h2>
+      <h2 class="section-heading">Publications</h2>
       <div class="card-stack">
         <article class="card">
           <div class="card-top">
@@ -494,7 +446,61 @@
               Publication ↗</a>
           </div>
         </article>
+      </div>
+    </section>
 
+    <!-- Education -->
+    <section id="education" class="section">
+      <h2 class="section-heading">Education</h2>
+      <div class="card-stack">
+        <article class="card edu-card">
+          <div class="edu-logo-box">
+            <img src="images/seu_logo.png" alt="Southeast University" />
+          </div>
+          <div class="edu-info">
+            <div class="card-top">
+              <h3>Southeast University</h3>
+              <span class="badge-date">2023 – Present</span>
+            </div>
+            <p class="card-sub">B.Sc. in Computer Science and Engineering</p>
+            <p class="card-meta">CGPA: 3.92 / 4.00</p>
+          </div>
+        </article>
+
+        <article class="card edu-card">
+          <div class="edu-logo-box">
+            <img src="images/mcpsc_logo.jpeg" alt="Mirpur Cantonment Public School and College" />
+          </div>
+          <div class="edu-info">
+            <div class="card-top">
+              <h3>Mirpur Cantonment Public School and College</h3>
+              <span class="badge-date">2019 – 2021</span>
+            </div>
+            <p class="card-sub">Higher Secondary Certificate — Science</p>
+            <p class="card-meta">GPA: 5.00</p>
+          </div>
+        </article>
+
+        <article class="card edu-card">
+          <div class="edu-logo-box">
+            <img src="images/acps_logo.png" alt="Adamjee Cantonment Public School" />
+          </div>
+          <div class="edu-info">
+            <div class="card-top">
+              <h3>Adamjee Cantonment Public School</h3>
+              <span class="badge-date">2014 – 2019</span>
+            </div>
+            <p class="card-sub">Secondary School Certificate — Science</p>
+            <p class="card-meta">GPA: 4.94</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Activities -->
+    <section id="activities" class="section">
+      <h2 class="section-heading">Activities</h2>
+      <div class="card-stack">
         <article class="card">
           <div class="card-top">
             <h3>Southeast Computer Club (SEUCC)</h3>
