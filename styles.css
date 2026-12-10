@@ -711,45 +711,51 @@ a:hover {
 
   .navbar-wrap {
     width: fit-content;
-    margin: 12px 1.25rem 0 auto;
+    max-width: calc(100% - 1.5rem);
+    margin: 12px auto 0;
     padding: 0;
   }
 
   .navbar {
-    padding: 0.5rem 0.65rem;
-    border-radius: 12px;
+    padding: 0.45rem 0.7rem;
+    border-radius: 9999px;
   }
 
   .menu-btn {
-    display: flex;
-    padding: 3px;
-    gap: 4px;
-  }
-
-  .menu-btn span {
-    width: 17px;
-    height: 2px;
+    display: none;
   }
 
   .nav-links {
-    display: none;
-    position: absolute;
-    top: calc(100% + 8px);
-    left: auto;
-    right: 0;
-    min-width: 210px;
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0.85rem 1.15rem;
-    gap: 0.7rem;
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    gap: 0.25rem;
   }
 
-  .nav-links.active {
-    display: flex;
+  .nav-text {
+    display: none;
+  }
+
+  .nav-links a {
+    width: 34px;
+    height: 34px;
+    justify-content: center;
+    border-radius: 9999px;
+  }
+
+  .nav-links a svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .nav-links a:hover,
+  .nav-links a:active {
+    background: #f1f5f9;
   }
 
   .hero {
@@ -764,8 +770,8 @@ a:hover {
   }
 
   .hero-photo {
-    width: 205px;
-    height: 205px;
+    width: 250px;
+    height: 250px;
   }
 
   .hero-content h1 {
