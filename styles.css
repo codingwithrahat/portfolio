@@ -760,13 +760,30 @@ a:hover {
 
   .hero {
     grid-template-columns: 1fr;
-    gap: 2.25rem;
-    padding: 2.5rem 0 2.5rem;
+    gap: 1.75rem;
+    padding: 2.25rem 0 2.5rem;
+  }
+
+  .hero-content {
+    display: contents;
+  }
+
+  .hero-top-text {
+    order: 1;
   }
 
   .hero-photo-wrap {
+    order: 2;
     justify-content: center;
     margin-right: 0;
+  }
+
+  .hero-bottom-meta {
+    order: 3;
+  }
+
+  .hero-bottom-meta .hero-divider {
+    margin: 0.25rem 0 1rem;
   }
 
   .hero-photo {
