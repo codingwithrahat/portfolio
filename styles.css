@@ -90,6 +90,7 @@ a:hover {
   font-weight: 500;
   letter-spacing: -0.01em;
   white-space: nowrap;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .nav-links a svg {
@@ -97,15 +98,30 @@ a:hover {
   height: 15px;
   color: var(--muted);
   flex-shrink: 0;
+  transition: color 0.25s ease;
 }
 
-.nav-links a:hover {
+.nav-links a.tapped {
   color: var(--text);
-  text-decoration: none;
 }
 
-.nav-links a:hover svg {
+.nav-links a.tapped svg {
   color: var(--text);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nav-links a:hover {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .nav-links a:hover svg {
+    color: var(--text);
+  }
+}
+
+.nav-links a:focus {
+  outline: none;
 }
 
 .menu-btn {
@@ -616,6 +632,11 @@ a:hover {
   font-size: 0.92rem;
 }
 
+.bullet-list li strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* Skills */
 .skills-grid-4 {
   display: grid;
@@ -746,6 +767,7 @@ a:hover {
     height: 34px;
     justify-content: center;
     border-radius: 9999px;
+    -webkit-tap-highlight-color: transparent;
   }
 
   .nav-links a svg {
@@ -753,9 +775,15 @@ a:hover {
     height: 17px;
   }
 
-  .nav-links a:hover,
-  .nav-links a:active {
+  .nav-links a:active,
+  .nav-links a.tapped {
     background: #f1f5f9;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .nav-links a:hover {
+      background: #f1f5f9;
+    }
   }
 
   .hero {

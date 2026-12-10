@@ -27,8 +27,21 @@ if (menuBtn && navLinks) {
     }
   }, { passive: true });
 
-  navLinks.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', closeMenu);
+  const allLinks = navLinks.querySelectorAll('a');
+  let tapTimer;
+
+  allLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      closeMenu();
+      allLinks.forEach((el) => el.classList.remove('tapped'));
+      link.classList.add('tapped');
+      clearTimeout(tapTimer);
+      tapTimer = setTimeout(() => link.classList.remove('tapped'), 350);
+      link.blur();
+    });
+    link.addEventListener('touchend', () => {
+      setTimeout(() => link.blur(), 50);
+    }, { passive: true });
   });
 }
 
