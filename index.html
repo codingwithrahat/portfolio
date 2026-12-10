@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -32,12 +32,13 @@
           </svg>
           Achievements
         </a>
-        <a href="#projects">
+        <a href="#cp">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
             stroke-linejoin="round">
-            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+            <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z" />
+            <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z" />
           </svg>
-          Projects
+          Problem Solving
         </a>
         <a href="#skills">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
@@ -46,6 +47,13 @@
             <path d="M19.5 4.5a2.12 2.12 0 0 1 0 3L8.5 18.5 4 20l1.5-4.5L16.5 4.5a2.12 2.12 0 0 1 3 0z" />
           </svg>
           Skills
+        </a>
+        <a href="#projects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+          </svg>
+          Projects
         </a>
         <a href="#publications">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
@@ -151,69 +159,141 @@
     <!-- Achievements -->
     <section id="achievements" class="section">
       <h2 class="section-heading">Achievements</h2>
-      <div class="card-stack">
-        <article class="card">
-          <div class="card-top">
-            <h3>2× ICPC Asia Dhaka Regionalist</h3>
-            <span class="badge-date">2026, 2025</span>
+      <div class="ach-list">
+        <article class="card ach-card">
+          <div class="ach-icon gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+              <path d="M4 22h16" />
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+            </svg>
           </div>
-          <p class="card-text">
-            Qualified for the main round by ranking 1st among Southeast University teams in the preliminary contest
-            (Team: <em>AlgoFlare » SEU</em>).
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>2× Intra University Champion</h3>
-            <span class="badge-date">ICPC Asia Dhaka Preliminary</span>
-          </div>
-          <p class="card-text">
-            Ranked 1st among all participating teams from Southeast University in ICPC Asia Dhaka Preliminary.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>Represented Southeast University at six Inter University Programming Contests</h3>
-            <span class="badge-date">IUPC</span>
-          </div>
-          <p class="card-text">
-            SUST 2026, NDUB 2026, BUET 2026, CUET 2025, DUET 2025, AUST 2025.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>Top 50 Finalist, MU Inter University AI Builders Hackathon 2026</h3>
-            <span class="badge-date">2026</span>
+          <div class="ach-body">
+            <div class="card-top">
+              <h3>2× ICPC Asia Dhaka Regionalist</h3>
+              <span class="badge-date">2026, 2025</span>
+            </div>
+            <p class="card-text">
+              Qualified for the main round by ranking 1st among Southeast University teams in the preliminary contest.
+            </p>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <h3>19th Place, CodeClash – Oscillon 2025</h3>
-            <span class="badge-date">2025</span>
+        <article class="card ach-card">
+          <div class="ach-icon gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
           </div>
-          <p class="card-text">
-            Organized by AUST (National Programming Contest) • Team <em>AlgoFlare » SEU</em>.
-          </p>
+          <div class="ach-body">
+            <div class="card-top">
+              <h3>2× Intra University Champion</h3>
+              <span class="badge-date">ICPC Asia Dhaka Preliminary</span>
+            </div>
+            <p class="card-text">
+              Ranked 1st among all participating teams from Southeast University in ICPC Asia Dhaka Preliminary.
+            </p>
+          </div>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <h3>51st Place, BUBT Inter University Collaborative Programming Contest 2025</h3>
-            <span class="badge-date">2025</span>
+        <article class="card ach-card">
+          <div class="ach-icon blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
           </div>
-          <p class="card-text">
-            National contest • Team <em>AlgoFlare » SEU</em>.
-          </p>
+          <div class="ach-body">
+            <div class="card-top">
+              <h3>Represented Southeast University at six Inter University Programming Contests</h3>
+              <span class="badge-date">6× IUPC</span>
+            </div>
+            <div class="ach-tags">
+              <span class="ach-tag">SUST 2026</span>
+              <span class="ach-tag">NDUB 2026</span>
+              <span class="ach-tag">BUET 2026</span>
+              <span class="ach-tag">CUET 2025</span>
+              <span class="ach-tag">DUET 2025</span>
+              <span class="ach-tag">AUST 2025</span>
+            </div>
+          </div>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <h3>72nd Place, NDUB Inter University Programming Contest 2026</h3>
-            <span class="badge-date">2026</span>
+        <article class="card ach-card">
+          <div class="ach-icon blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <div class="ach-body">
+            <div class="card-top">
+              <h3>Top 50 Finalist, MU Inter University AI Builders Hackathon 2026</h3>
+              <span class="badge-date">2026</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card ach-card">
+          <div class="ach-icon emerald" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M8 21h8" />
+              <path d="M12 17v4" />
+              <path d="M7 4h10" />
+              <path d="M17 4v8a5 5 0 0 1-10 0V4" />
+            </svg>
+          </div>
+          <div class="ach-body">
+            <div class="card-top">
+              <h3>19th Place, CodeClash – Oscillon 2025</h3>
+              <span class="badge-date">2025</span>
+            </div>
+            <p class="card-text">Organized by AUST (National Programming Contest).</p>
+          </div>
+        </article>
+
+        <article class="card ach-card">
+          <div class="ach-icon emerald" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M8 21h8" />
+              <path d="M12 17v4" />
+              <path d="M7 4h10" />
+              <path d="M17 4v8a5 5 0 0 1-10 0V4" />
+            </svg>
+          </div>
+          <div class="ach-body">
+            <div class="card-top">
+              <h3>51st Place, BUBT Inter University Collaborative Programming Contest 2025</h3>
+              <span class="badge-date">2025</span>
+            </div>
+            <p class="card-text">National Inter-University Programming Contest.</p>
+          </div>
+        </article>
+
+        <article class="card ach-card">
+          <div class="ach-icon emerald" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M8 21h8" />
+              <path d="M12 17v4" />
+              <path d="M7 4h10" />
+              <path d="M17 4v8a5 5 0 0 1-10 0V4" />
+            </svg>
+          </div>
+          <div class="ach-body">
+            <div class="card-top">
+              <h3>72nd Place, NDUB Inter University Programming Contest 2026</h3>
+              <span class="badge-date">2026</span>
+            </div>
           </div>
         </article>
       </div>
@@ -225,21 +305,59 @@
       <div class="card cp-summary-card">
         <div class="cp-stats">
           <div class="cp-stat">
-            <span class="cp-stat-val">1200+</span>
-            <span class="cp-stat-label">Problems Solved</span>
+            <div class="cp-stat-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+              <span>Problems Solved</span>
+            </div>
+            <div class="cp-stat-main">
+              <span class="cp-stat-val">1200+</span>
+              <span class="cp-stat-sub">Total Solved</span>
+            </div>
+            <span class="cp-rank-badge neutral">Across Online Judges</span>
           </div>
-          <div class="cp-stat">
-            <span class="cp-stat-val">1277</span>
-            <span class="cp-stat-label">Codeforces (Pupil)</span>
-          </div>
-          <div class="cp-stat">
-            <span class="cp-stat-val">1572</span>
-            <span class="cp-stat-label">CodeChef (2★)</span>
-          </div>
-          <div class="cp-stat">
-            <span class="cp-stat-val">1584</span>
-            <span class="cp-stat-label">LeetCode</span>
-          </div>
+
+          <a href="https://codeforces.com/profile/codingwithrahat" target="_blank" rel="noopener noreferrer"
+            class="cp-stat cp-stat-link">
+            <div class="cp-stat-head">
+              <img src="images/codeforces.webp" alt="Codeforces" />
+              <span>Codeforces</span>
+            </div>
+            <div class="cp-stat-main">
+              <span class="cp-stat-val">1277</span>
+              <span class="cp-stat-sub">Max Rating</span>
+            </div>
+            <span class="cp-rank-badge cf">Pupil</span>
+          </a>
+
+          <a href="https://www.codechef.com/users/codewithrahat" target="_blank" rel="noopener noreferrer"
+            class="cp-stat cp-stat-link">
+            <div class="cp-stat-head">
+              <img src="images/codechef.png" alt="CodeChef" />
+              <span>CodeChef</span>
+            </div>
+            <div class="cp-stat-main">
+              <span class="cp-stat-val">1572</span>
+              <span class="cp-stat-sub">Max Rating</span>
+            </div>
+            <span class="cp-rank-badge cc">2★ Coder</span>
+          </a>
+
+          <a href="https://leetcode.com/u/codingwithrahat/" target="_blank" rel="noopener noreferrer"
+            class="cp-stat cp-stat-link">
+            <div class="cp-stat-head">
+              <img src="images/LeetCode_logo.png" alt="LeetCode" />
+              <span>LeetCode</span>
+            </div>
+            <div class="cp-stat-main">
+              <span class="cp-stat-val">1584</span>
+              <span class="cp-stat-sub">Max Rating</span>
+            </div>
+            <span class="cp-rank-badge lc">Contest Rating</span>
+          </a>
         </div>
 
         <div class="judge-links">
@@ -276,6 +394,159 @@
             <img src="images/atcoder.webp" alt="AtCoder" /> AtCoder
           </a>
         </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section">
+      <h2 class="section-heading">Technical Skills</h2>
+      <div class="skills-grid-4">
+        <article class="card skill-card">
+          <h3 class="skill-group-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+            Languages
+          </h3>
+          <div class="skill-chips">
+            <span class="skill-chip">C</span>
+            <span class="skill-chip">C++</span>
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">Java</span>
+            <span class="skill-chip">JavaScript</span>
+            <span class="skill-chip">SQL</span>
+            <span class="skill-chip">Bash</span>
+            <span class="skill-chip">8086 Assembly</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <h3 class="skill-group-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="8" rx="2" />
+              <rect x="2" y="13" width="20" height="8" rx="2" />
+              <line x1="6" y1="7" x2="6.01" y2="7" />
+              <line x1="6" y1="17" x2="6.01" y2="17" />
+            </svg>
+            Backend
+          </h3>
+          <div class="skill-chips">
+            <span class="skill-chip">FastAPI</span>
+            <span class="skill-chip">Spring Boot</span>
+            <span class="skill-chip">Spring Security</span>
+            <span class="skill-chip">Spring MVC</span>
+            <span class="skill-chip">Spring Data JPA</span>
+            <span class="skill-chip">JWT</span>
+            <span class="skill-chip">REST APIs</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <h3 class="skill-group-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z" />
+              <path d="M16 14a4 4 0 0 1 4 4v2H4v-2a4 4 0 0 1 4-4h8z" />
+            </svg>
+            AI / GenAI
+          </h3>
+          <div class="skill-chips">
+            <span class="skill-chip">LangChain</span>
+            <span class="skill-chip">RAG Pipelines</span>
+            <span class="skill-chip">LLM Integration</span>
+            <span class="skill-chip">Prompt Engineering</span>
+            <span class="skill-chip">Vector Databases</span>
+            <span class="skill-chip">ChromaDB</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <h3 class="skill-group-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+            </svg>
+            Core &amp; Others
+          </h3>
+          <div class="skill-chips">
+            <span class="skill-chip">Data Structures &amp; Algorithms</span>
+            <span class="skill-chip">System Design</span>
+            <span class="skill-chip">OOP</span>
+            <span class="skill-chip">Socket Programming</span>
+            <span class="skill-chip">Networking</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <h3 class="skill-group-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            Frontend
+          </h3>
+          <div class="skill-chips">
+            <span class="skill-chip">React.js</span>
+            <span class="skill-chip">HTML</span>
+            <span class="skill-chip">CSS</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <h3 class="skill-group-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+            </svg>
+            Databases
+          </h3>
+          <div class="skill-chips">
+            <span class="skill-chip">MySQL</span>
+            <span class="skill-chip">MongoDB</span>
+            <span class="skill-chip">SQLite</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <h3 class="skill-group-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4" />
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg>
+            Testing
+          </h3>
+          <div class="skill-chips">
+            <span class="skill-chip">JUnit 5</span>
+            <span class="skill-chip">Spring Boot Test</span>
+            <span class="skill-chip">pytest</span>
+          </div>
+        </article>
+
+        <article class="card skill-card">
+          <h3 class="skill-group-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+            </svg>
+            Tools &amp; DevOps
+          </h3>
+          <div class="skill-chips">
+            <span class="skill-chip">Git</span>
+            <span class="skill-chip">GitHub</span>
+            <span class="skill-chip">Linux</span>
+            <span class="skill-chip">Docker</span>
+            <span class="skill-chip">Render</span>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -411,43 +682,6 @@
       </div>
     </section>
 
-    <!-- Technical Skills -->
-    <section id="skills" class="section">
-      <h2 class="section-heading">Technical Skills</h2>
-      <div class="card">
-        <dl class="skills-list">
-          <div class="skill-row">
-            <dt>Languages</dt>
-            <dd>C, C++, Python, Java, JavaScript, SQL, Bash, 8086 Assembly</dd>
-          </div>
-          <div class="skill-row">
-            <dt>Backend</dt>
-            <dd>FastAPI, Spring Boot, Spring Security, Spring MVC, Spring Data JPA, JWT, REST APIs</dd>
-          </div>
-          <div class="skill-row">
-            <dt>Databases</dt>
-            <dd>MySQL, MongoDB, PostgreSQL, SQLite</dd>
-          </div>
-          <div class="skill-row">
-            <dt>AI / GenAI</dt>
-            <dd>LangChain, RAG Pipelines, LLM Integration, Prompt Engineering, Vector Databases (ChromaDB)</dd>
-          </div>
-          <div class="skill-row">
-            <dt>Testing</dt>
-            <dd>JUnit 5, Spring Boot Test, pytest</dd>
-          </div>
-          <div class="skill-row">
-            <dt>Tools</dt>
-            <dd>Git, GitHub, Linux, Docker, Render</dd>
-          </div>
-          <div class="skill-row">
-            <dt>Frontend &amp; Core</dt>
-            <dd>React.js, HTML, CSS, Data Structures &amp; Algorithms, OOP, Socket Programming, Networking</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
     <!-- Publications -->
     <section id="publications" class="section">
       <h2 class="section-heading">Publications</h2>
@@ -556,7 +790,10 @@
         </div>
         <div class="contact-item">
           <span class="contact-label">Phone</span>
-          <a href="tel:+8801571556201">+880 1571-556201</a>
+          <div class="card-links" style="margin-top: 0;">
+            <a href="tel:+8801571556201">+880 1571-556201</a>
+            <a href="tel:+8801318706554">+880 1318-706554</a>
+          </div>
         </div>
         <div class="contact-item">
           <span class="contact-label">Location</span>
