@@ -1,15 +1,45 @@
 :root {
   --bg: #ffffff;
+  --card-bg: #ffffff;
   --surface: #f8fafc;
+  --surface-hover: #f1f5f9;
   --border: #e2e8f0;
   --border-soft: #f1f5f9;
+  --border-hover: #cbd5e1;
   --text: #0f172a;
   --text-secondary: #475569;
   --muted: #64748b;
   --accent: #2563eb;
   --accent-hover: #1d4ed8;
+  --nav-bg: rgba(255, 255, 255, 0.92);
+  --btn-primary-bg: #0f172a;
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: #1e293b;
+  --photo-border: #ffffff;
+  --shadow-card: 0 6px 20px rgba(15, 23, 42, 0.04);
   --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #0d1117;
+  --card-bg: #161b22;
+  --surface: #21262d;
+  --surface-hover: #292e36;
+  --border: #30363d;
+  --border-soft: #21262d;
+  --border-hover: #8b949e;
+  --text: #e6edf3;
+  --text-secondary: #9198a1;
+  --muted: #8b949e;
+  --accent: #58a6ff;
+  --accent-hover: #79c0ff;
+  --nav-bg: rgba(22, 27, 34, 0.9);
+  --btn-primary-bg: #f0f6fc;
+  --btn-primary-text: #0d1117;
+  --btn-primary-hover: #ffffff;
+  --photo-border: #30363d;
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.35);
 }
 
 * {
@@ -67,9 +97,9 @@ a:hover {
   align-items: center;
   justify-content: center;
   padding: 0.8rem 1.85rem;
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--nav-bg);
   backdrop-filter: blur(12px);
-  border: 1px solid var(--border-soft);
+  border: 1px solid var(--border);
   border-radius: 9999px;
   box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
 }
@@ -122,6 +152,53 @@ a:hover {
 
 .nav-links a:focus {
   outline: none;
+}
+
+.nav-sep {
+  width: 1px;
+  height: 18px;
+  background: var(--border);
+  margin: 0 1rem;
+  flex-shrink: 0;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.theme-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .theme-toggle:hover {
+    background: var(--surface-hover);
+    color: var(--text);
+  }
 }
 
 .menu-btn {
@@ -190,7 +267,7 @@ a:hover {
 .hero-divider {
   width: 56px;
   height: 1px;
-  background: #cbd5e1;
+  background: var(--border);
   margin: 1.25rem 0;
 }
 
@@ -227,9 +304,9 @@ a:hover {
 }
 
 .icon-btn:hover {
-  background: #f1f5f9;
+  background: var(--surface-hover);
   color: var(--text);
-  border-color: #cbd5e1;
+  border-color: var(--border-hover);
   transform: translateY(-1px);
   text-decoration: none;
 }
@@ -240,8 +317,8 @@ a:hover {
   align-items: center;
   gap: 0.45rem;
   padding: 0 0.9rem;
-  background: var(--text);
-  color: #ffffff;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
   border-radius: 8px;
   font-size: 0.85rem;
   font-weight: 500;
@@ -254,8 +331,8 @@ a:hover {
 }
 
 .cv-pill:hover {
-  background: #1e293b;
-  color: #ffffff;
+  background: var(--btn-primary-hover);
+  color: var(--btn-primary-text);
   transform: translateY(-1px);
   text-decoration: none;
 }
@@ -271,7 +348,7 @@ a:hover {
   height: 315px;
   border-radius: 50%;
   object-fit: cover;
-  border: 4px solid #ffffff;
+  border: 4px solid var(--photo-border);
   box-shadow: 0 12px 32px rgba(15, 23, 42, 0.1);
 }
 
@@ -303,7 +380,7 @@ a:hover {
 
 .card {
   min-width: 0;
-  background: #ffffff;
+  background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1.25rem 1.35rem;
@@ -311,8 +388,8 @@ a:hover {
 }
 
 .card:hover {
-  border-color: #cbd5e1;
-  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-card);
 }
 
 .card-top {
@@ -414,6 +491,21 @@ a:hover {
   color: #15803d;
 }
 
+[data-theme="dark"] .ach-icon.gold {
+  background: rgba(210, 153, 34, 0.15);
+  color: #e3b341;
+}
+
+[data-theme="dark"] .ach-icon.blue {
+  background: rgba(88, 166, 255, 0.15);
+  color: #58a6ff;
+}
+
+[data-theme="dark"] .ach-icon.emerald {
+  background: rgba(63, 185, 80, 0.15);
+  color: #3fb950;
+}
+
 .ach-body {
   flex: 1;
   min-width: 0;
@@ -487,8 +579,8 @@ a:hover {
 
 .cp-stat-link:hover {
   transform: translateY(-2px);
-  border-color: #cbd5e1;
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.05);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-card);
   text-decoration: none;
 }
 
@@ -558,6 +650,26 @@ a:hover {
   color: #b45309;
 }
 
+[data-theme="dark"] .cp-rank-badge.neutral {
+  background: var(--surface-hover);
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .cp-rank-badge.cf {
+  background: rgba(63, 185, 80, 0.15);
+  color: #3fb950;
+}
+
+[data-theme="dark"] .cp-rank-badge.cc {
+  background: rgba(88, 166, 255, 0.15);
+  color: #58a6ff;
+}
+
+[data-theme="dark"] .cp-rank-badge.lc {
+  background: rgba(210, 153, 34, 0.15);
+  color: #e3b341;
+}
+
 .judge-links {
   display: grid;
   grid-template-columns: repeat(8, minmax(0, 1fr));
@@ -581,9 +693,9 @@ a:hover {
 }
 
 .judge-chip:hover {
-  background: #f1f5f9;
+  background: var(--surface-hover);
   color: var(--text);
-  border-color: #cbd5e1;
+  border-color: var(--border-hover);
   text-decoration: none;
 }
 
@@ -689,8 +801,8 @@ a:hover {
 }
 
 .skill-chip:hover {
-  background: #f1f5f9;
-  border-color: #cbd5e1;
+  background: var(--surface-hover);
+  border-color: var(--border-hover);
   color: var(--text);
 }
 
@@ -777,12 +889,21 @@ a:hover {
 
   .nav-links a:active,
   .nav-links a.tapped {
-    background: #f1f5f9;
+    background: var(--surface-hover);
+  }
+
+  .nav-sep {
+    margin: 0 0.35rem;
+  }
+
+  .theme-toggle {
+    width: 34px;
+    height: 34px;
   }
 
   @media (hover: hover) and (pointer: fine) {
     .nav-links a:hover {
-      background: #f1f5f9;
+      background: var(--surface-hover);
     }
   }
 
